@@ -1,0 +1,35 @@
+.sidebar {
+  background-color: #fff;
+  width: 250px;
+  height: 100vh;
+  /* border-radius: 8px; */
+}
+.sidebar__header {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  /* border-bottom: 1px solid #ddd; */
+}
+.sidebar__nav {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  gap: 8px;
+}
+.sidebar__nav__item {
+  padding: 10px;
+  text-decoration: none;
+  color: #000000;
+}
+.sidebar__nav__item:hover {
+  background-color: #fcf0ce;
+  border-radius: 8px;
+}
+.sidebar__nav__item.active {
+  background-color: #fcf0ce;
+  font-weight: bold;
+  border-radius: 8px;
+}
+.sidebar__header {
+  width: 70%;
+}
